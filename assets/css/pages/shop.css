@@ -1,6 +1,6 @@
 .shop-section {
-  padding: 100px 0;
-  scroll-margin-top: 20px;
+  padding: 120px 0;
+  scroll-margin-top: 80px;
 }
 
 .pagination-list {
@@ -8,37 +8,35 @@
   justify-content: center;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 60px;
+  margin-top: 80px;
 }
 
 .page-button {
-  min-width: 30px;
-  height: 30px;
+  width: 26px;
+  height: 26px;
+  padding: 0;
   border: 0;
-  border-radius: var(--radius);
+  border-radius: 3px;
   background: transparent;
   color: var(--color-text);
-  transition: background-color 0.3s, color 0.3s;
+  line-height: 26px;
 }
 
-.page-button:hover,
 .page-button.active {
-  background-color: var(--color-section);
-  color: var(--color-dark);
+  background-color: #dae0e8;
 }
 
-.page-arrow,
-.page-arrow:hover {
+.page-arrow {
   background-color: var(--color-dark);
   color: var(--color-white);
 }
 
 .page-arrow:hover {
-  background-color: var(--color-primary);
+  background-color: var(--color-green);
 }
 
 @media (max-width: 767.98px) {
   .shop-section {
-    padding: 50px 0;
+    padding: 60px 0;
   }
 }

@@ -17,16 +17,16 @@ function createPageButton(page) {
 }
 
 function createArrowButton(step, icon, label) {
-  return `<button type="button" class="page-button page-arrow" data-step="${step}" aria-label="${label}"><i class="bi ${icon}"></i></button>`;
+  return `<button type="button" class="page-button page-arrow" data-step="${step}" aria-label="${label}"><i class="fa ${icon}"></i></button>`;
 }
 
 function renderPagination() {
   const pageButtons = Array.from({ length: totalPages }, (_, index) => createPageButton(index + 1));
 
   pagination.innerHTML = [
-    createArrowButton(-1, "bi-chevron-left", "Previous page"),
+    createArrowButton(-1, "fa-angle-left", "Previous page"),
     ...pageButtons,
-    createArrowButton(1, "bi-chevron-right", "Next page"),
+    createArrowButton(1, "fa-angle-right", "Next page"),
   ].join("");
 }
 

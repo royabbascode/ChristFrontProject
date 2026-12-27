@@ -20,12 +20,12 @@ function createProductCard(product) {
           <img src="${product.images[0]}" alt="${product.name}">
         </a>
         <button type="button" class="wishlist-toggle" data-toggle-wishlist="${product.id}" aria-label="Add ${product.name} to wishlist">
-          <i class="bi bi-heart"></i>
+          <i class="fa fa-heart-o"></i>
         </button>
         ${createNewLabel(product)}
       </div>
       <h3 class="product-name"><a href="${url}">${product.name}</a></h3>
-      <p class="product-category">${product.category}</p>
+      <a class="product-category" href="#" data-inactive-link>${product.category}</a>
       <p class="product-price">${formatPrice(product.price)}</p>
       <button type="button" class="button button-dark" data-add-to-cart="${product.id}">Add to cart</button>
     </article>
