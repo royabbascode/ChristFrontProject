@@ -1,0 +1,262 @@
+.hero-slide {
+  position: relative;
+  height: 630px;
+}
+
+.hero-slide > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.hero-offer {
+  margin: 0;
+  font-size: clamp(26px, 4vw, 50px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero-title {
+  margin-bottom: 16px;
+  font-size: clamp(38px, 8vw, 100px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.hero-text {
+  max-width: 800px;
+  margin-bottom: 30px;
+  font-size: clamp(14px, 2vw, 20px);
+  line-height: 1.6;
+}
+
+.hero-content .button {
+  padding: 10px 32px;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.hero-slider .carousel-indicators [data-bs-target] {
+  width: 14px;
+  height: 14px;
+  border: 1px solid var(--color-white);
+  border-radius: 50%;
+  background-color: transparent;
+  opacity: 1;
+}
+
+.hero-slider .carousel-indicators .active {
+  background-color: var(--color-white);
+}
+
+.home-section {
+  padding: 90px 0;
+}
+
+.section-gray {
+  background-color: var(--color-section);
+}
+
+.banners {
+  padding-bottom: 0;
+}
+
+.banner {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  min-height: 190px;
+}
+
+.banner > img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: inherit;
+  height: 280px;
+  padding: 20px 40px;
+}
+
+.banner-content h2 {
+  margin-bottom: 18px;
+  font-size: clamp(24px, 3vw, 36px);
+}
+
+.banner-content h2 span {
+  display: block;
+  font-size: 0.8em;
+}
+
+.banner-light-text {
+  align-items: flex-end;
+}
+
+.banner-light-text .banner-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.banner-light-text h2 {
+  color: var(--color-white);
+}
+
+.banner-dark-text strong {
+  color: var(--color-primary);
+}
+
+.banner-link {
+  border-bottom: 1px solid var(--color-primary);
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.reviews {
+  background: var(--color-section) url("../../images/reviews-bg.png") center / cover;
+}
+
+.review {
+  max-width: 830px;
+  margin: 0 auto;
+  padding-bottom: 60px;
+  text-align: center;
+}
+
+.review img {
+  width: 114px;
+  margin-bottom: 26px;
+  border-radius: 50%;
+}
+
+.review blockquote {
+  font-size: 20px;
+  font-style: italic;
+  line-height: 30px;
+}
+
+.review figcaption {
+  color: var(--color-dark);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.reviews .carousel-indicators {
+  margin-bottom: 0;
+}
+
+.reviews .carousel-indicators [data-bs-target] {
+  width: 8px;
+  height: 8px;
+  margin: 0 8px;
+  border: 0;
+  border-radius: 50%;
+  background-color: var(--color-text);
+}
+
+.reviews .carousel-indicators .active {
+  outline: 1px solid var(--color-text);
+  outline-offset: 5px;
+}
+
+.newsletter {
+  text-align: center;
+}
+
+.newsletter .section-title {
+  margin-bottom: 20px;
+}
+
+.newsletter p {
+  max-width: 720px;
+  margin: 0 auto 50px;
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.newsletter-form {
+  display: flex;
+  max-width: 512px;
+  margin: 0 auto;
+}
+
+.newsletter-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 20px;
+  border: 0;
+  background-color: var(--color-white);
+}
+
+.newsletter-form .button {
+  padding: 10px 32px;
+  border-radius: 0;
+}
+
+.blog-card img {
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.blog-date {
+  margin: 0;
+  color: var(--color-dark);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.blog-card h3 {
+  margin-bottom: 14px;
+  font-size: 22px;
+}
+
+.blog-more {
+  border-bottom: 1px solid var(--color-green);
+  color: var(--color-green);
+  font-style: italic;
+}
+
+@media (max-width: 767.98px) {
+  .hero-slide {
+    height: 440px;
+  }
+
+  .home-section {
+    padding: 50px 0;
+  }
+
+  .banners {
+    padding-bottom: 0;
+  }
+
+  .banner-content {
+    height: 220px;
+    padding: 20px;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+}

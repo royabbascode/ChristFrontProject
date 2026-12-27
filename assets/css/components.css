@@ -1,0 +1,111 @@
+.button {
+  display: inline-block;
+  padding: 7px 22px;
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.button-dark {
+  background-color: var(--color-dark);
+  color: var(--color-white);
+}
+
+.button-dark:hover {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.button-green {
+  background-color: var(--color-green);
+  color: var(--color-white);
+}
+
+.button-green:hover {
+  background-color: var(--color-green-hover);
+  color: var(--color-white);
+}
+
+.button-outline {
+  border-color: var(--color-white);
+  background: transparent;
+  color: var(--color-white);
+}
+
+.button-outline:hover {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.section-title {
+  margin-bottom: 50px;
+  padding: 10px 0;
+  background: url("../images/section-title-bg.png") center no-repeat;
+  font-size: 36px;
+  line-height: 40px;
+  text-align: center;
+}
+
+.product-card {
+  height: 100%;
+}
+
+.product-media {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 20px;
+  border-radius: var(--radius);
+  background-color: var(--color-section);
+}
+
+.product-media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 325 / 386;
+  object-fit: cover;
+}
+
+.wishlist-toggle {
+  position: absolute;
+  top: 18px;
+  left: 22px;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background-color: var(--color-dark);
+  color: var(--color-white);
+  transition: background-color 0.3s;
+}
+
+.wishlist-toggle:hover {
+  background-color: var(--color-primary);
+}
+
+.product-label {
+  position: absolute;
+  top: 22px;
+  right: 26px;
+  border-bottom: 1px solid var(--color-green);
+  color: var(--color-green);
+}
+
+.product-name {
+  margin-bottom: 2px;
+  font-size: 20px;
+}
+
+.product-category {
+  margin-bottom: 4px;
+}
+
+.product-price {
+  margin-bottom: 14px;
+  color: var(--color-dark);
+  font-size: 22px;
+  font-weight: 700;
+}
