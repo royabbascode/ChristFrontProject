@@ -35,6 +35,30 @@ function initSearchToggle() {
   form.addEventListener("submit", (event) => event.preventDefault());
 }
 
+function renderLists() {
+  renderCart();
+  renderWishlist();
+}
+
+function handleListClick(event) {
+  const button = event.target.closest("button");
+  if (!button) return;
+
+  const { addToCart: addId, toggleWishlist: toggleId, removeFromCart: cartId, removeFromWishlist: wishId, cartStep, productId } = button.dataset;
+
+  if (addId) {
+    const quantityInput = button.dataset.quantityFrom && document.querySelector(button.dataset.quantityFrom);
+    addToCart(Number(addId), quantityInput ? Number(quantityInput.value) : 1);
+  }
+  if (toggleId) toggleWishlist(Number(toggleId));
+  if (cartId) removeFromCart(Number(cartId));
+  if (wishId) removeFromWishlist(Number(wishId));
+  if (cartStep) changeQuantity(Number(productId), Number(cartStep));
+}
+
 disableInactiveLinks();
 initScrollEffects();
 initSearchToggle();
+document.addEventListener("click", handleListClick);
+window.addEventListener("pageshow", renderLists);
+renderLists();

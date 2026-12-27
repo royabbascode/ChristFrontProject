@@ -19,8 +19,12 @@
   <link rel="stylesheet" href="assets/css/pages/shop.css">
 
   <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
   <script defer src="assets/js/data/products.js"></script>
+  <script defer src="assets/js/storage.js"></script>
   <script defer src="assets/js/product-card.js"></script>
+  <script defer src="assets/js/cart.js"></script>
+  <script defer src="assets/js/wishlist.js"></script>
   <script defer src="assets/js/main.js"></script>
   <script defer src="assets/js/pages/shop.js"></script>
 </head>
@@ -42,17 +46,19 @@
 
         <ul class="header-actions">
           <li><a href="#" data-inactive-link>My Account</a></li>
-          <li>
-            <button type="button" class="icon-button" aria-label="Open wishlist">
+          <li class="dropdown">
+            <button type="button" class="icon-button" data-bs-toggle="dropdown" data-bs-auto-close="outside" data-bs-display="static" aria-expanded="false" aria-label="Open wishlist">
               Wishlist
               <span class="count-badge" data-wishlist-count>0</span>
             </button>
+            <div class="dropdown-menu mini-panel" id="wishlist-panel"></div>
           </li>
-          <li>
-            <button type="button" class="icon-button cart-button" aria-label="Open cart">
+          <li class="dropdown">
+            <button type="button" class="icon-button cart-button" data-bs-toggle="dropdown" data-bs-auto-close="outside" data-bs-display="static" aria-expanded="false" aria-label="Open cart">
               <i class="fa fa-shopping-cart"></i>
               <span class="count-badge" data-cart-count>0</span>
             </button>
+            <div class="dropdown-menu mini-panel" id="cart-panel"></div>
           </li>
         </ul>
       </div>

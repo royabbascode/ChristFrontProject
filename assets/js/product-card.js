@@ -36,4 +36,23 @@ function renderProducts(container, list) {
   container.innerHTML = list
     .map((product) => `<div class="col-12 col-md-6 col-lg-4">${createProductCard(product)}</div>`)
     .join("");
+  updateWishlistButtons();
+}
+
+function createPanelItem(product, details) {
+  const url = getProductUrl(product);
+
+  return `
+    <li class="panel-item">
+      <a class="panel-image" href="${url}"><img src="${product.images[0]}" alt="${product.name}"></a>
+      <div class="panel-info">
+        <a class="panel-name" href="${url}">${product.name}</a>
+        ${details}
+      </div>
+    </li>
+  `;
+}
+
+function createRemoveButton(attribute, product) {
+  return `<button type="button" class="panel-remove" ${attribute}="${product.id}" aria-label="Remove ${product.name}"><i class="fa fa-trash-o"></i></button>`;
 }

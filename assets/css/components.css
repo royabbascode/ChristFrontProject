@@ -151,3 +151,140 @@
     font-size: 24px;
   }
 }
+
+.mini-panel {
+  right: 0;
+  left: auto;
+  width: 290px;
+  margin-top: 20px;
+  padding: 20px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  color: var(--color-text);
+  font-size: 14px;
+  font-weight: 400;
+  text-transform: none;
+}
+
+.panel-list {
+  max-height: 320px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.panel-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.panel-image {
+  flex: 0 0 65px;
+}
+
+.panel-image img {
+  width: 100%;
+  background-color: var(--color-section);
+}
+
+.panel-info {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  padding-right: 20px;
+}
+
+.panel-name {
+  display: block;
+  color: var(--color-dark);
+  line-height: 20px;
+}
+
+.panel-price {
+  margin: 0;
+  font-size: 12px;
+}
+
+.panel-quantity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.panel-quantity button,
+.panel-add,
+.panel-remove {
+  border: 0;
+  background: none;
+  color: var(--color-text);
+}
+
+.panel-quantity button {
+  padding: 0 4px;
+}
+
+.panel-add {
+  padding: 0;
+  color: var(--color-green);
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.panel-remove {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 0;
+  font-size: 16px;
+}
+
+.panel-remove:hover,
+.panel-quantity button:hover {
+  color: var(--color-primary);
+}
+
+.panel-total {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  color: var(--color-dark);
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.panel-checkout {
+  display: block;
+  padding: 6px 15px;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.panel-checkout:hover {
+  background-color: #ca1313;
+  color: var(--color-white);
+}
+
+.panel-empty {
+  margin: 0;
+  text-align: center;
+}
+
+@media (max-width: 767.98px) {
+  .header-actions > li {
+    position: static;
+  }
+
+  .mini-panel.show {
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
