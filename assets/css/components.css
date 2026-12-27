@@ -152,11 +152,14 @@
   }
 }
 
-.mini-panel {
+.mini-panel[data-bs-popper] {
   right: 0;
   left: auto;
-  width: 290px;
   margin-top: 20px;
+}
+
+.mini-panel {
+  width: 290px;
   padding: 20px;
   border: 0;
   border-radius: 0;

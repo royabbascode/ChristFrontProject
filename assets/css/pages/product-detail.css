@@ -289,10 +289,6 @@
 }
 
 @media (max-width: 767.98px) {
-  .detail-section {
-    padding: 60px 0;
-  }
-
   .gallery > .thumbnails {
     flex-basis: 80px;
   }
