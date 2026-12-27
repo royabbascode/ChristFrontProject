@@ -26,7 +26,6 @@ img {
   height: auto;
 }
 
-/* Bootstrap grows the container past the width used in the design */
 .container {
   max-width: var(--container-width);
 }
