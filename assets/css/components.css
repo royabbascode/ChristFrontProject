@@ -1,12 +1,13 @@
 .button {
   display: inline-block;
-  padding: 7px 22px;
-  border: 2px solid transparent;
+  height: 36px;
+  padding: 6px 23px;
+  border: 0;
   border-radius: var(--radius);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 700;
+  line-height: 24px;
   text-transform: uppercase;
-  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
 }
 
 .button-dark {
@@ -15,38 +16,16 @@
 }
 
 .button-dark:hover {
-  background-color: var(--color-primary);
-  color: var(--color-white);
-}
-
-.button-green {
   background-color: var(--color-green);
   color: var(--color-white);
 }
 
-.button-green:hover {
-  background-color: var(--color-green-hover);
-  color: var(--color-white);
-}
-
-.button-outline {
-  border-color: var(--color-white);
-  background: transparent;
-  color: var(--color-white);
-}
-
-.button-outline:hover {
-  border-color: var(--color-primary);
-  background-color: var(--color-primary);
-  color: var(--color-white);
-}
-
 .section-title {
-  margin-bottom: 50px;
-  padding: 10px 0;
+  margin-bottom: 60px;
+  padding: 20px 0;
   background: url("../images/section-title-bg.png") center no-repeat;
   font-size: 36px;
-  line-height: 40px;
+  line-height: 28px;
   text-align: center;
 }
 
@@ -57,64 +36,70 @@
 .product-media {
   position: relative;
   overflow: hidden;
-  margin-bottom: 20px;
+  margin-bottom: 21px;
   border-radius: var(--radius);
-  background-color: var(--color-section);
 }
 
 .product-media img {
   display: block;
   width: 100%;
-  aspect-ratio: 325 / 386;
-  object-fit: cover;
 }
 
 .wishlist-toggle {
   position: absolute;
-  top: 18px;
-  left: 22px;
+  top: 20px;
+  left: 25px;
   width: 40px;
   height: 40px;
   border: 0;
   border-radius: 50%;
   background-color: var(--color-dark);
   color: var(--color-white);
-  transition: background-color 0.3s;
+  font-size: 16px;
 }
 
 .wishlist-toggle:hover {
-  background-color: var(--color-primary);
+  background-color: var(--color-green);
 }
 
 .product-label {
   position: absolute;
-  top: 22px;
-  right: 26px;
+  top: 33px;
+  right: 30px;
+  padding-bottom: 3px;
   border-bottom: 1px solid var(--color-green);
   color: var(--color-green);
+  line-height: 12px;
 }
 
 .product-name {
-  margin-bottom: 2px;
+  margin: 0;
   font-size: 20px;
+  line-height: 30px;
 }
 
 .product-category {
-  margin-bottom: 4px;
+  display: block;
+  width: fit-content;
+  line-height: 20px;
+}
+
+.product-name a:hover,
+.product-category:hover {
+  color: var(--color-green);
 }
 
 .product-price {
-  margin-bottom: 14px;
+  margin-bottom: 20px;
+  padding-top: 5px;
   color: var(--color-dark);
-  font-size: 22px;
+  font-size: 24px;
   font-weight: 700;
+  line-height: 30px;
 }
 
 .page-banner {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 340px;
+  padding: 150px 0;
   background: url("../images/page-banner.jpg") center / cover;
 }
 
@@ -122,16 +107,47 @@
   margin: 0;
   color: var(--color-white);
   font-size: 40px;
+  line-height: 1;
   text-align: center;
   text-transform: uppercase;
 }
 
+@media (min-width: 1600px) {
+  .page-banner {
+    padding: 230px 0;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .page-banner {
+    padding: 120px 0;
+  }
+}
+
 @media (max-width: 767.98px) {
   .page-banner {
-    height: 200px;
+    padding: 100px 0;
   }
 
   .page-banner h1 {
-    font-size: 28px;
+    font-size: 24px;
+  }
+
+  .section-title {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .page-banner {
+    padding: 60px 0;
+  }
+
+  .page-banner h1 {
+    font-size: 18px;
+  }
+
+  .section-title {
+    font-size: 24px;
   }
 }
