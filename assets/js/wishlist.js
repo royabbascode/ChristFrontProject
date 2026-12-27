@@ -23,16 +23,6 @@ function toggleWishlist(productId) {
   }
 }
 
-function createWishlistItem(productId) {
-  const product = findProduct(productId);
-
-  return createPanelItem(product, `
-    <p class="panel-price">${formatPrice(product.price)}</p>
-    <button type="button" class="panel-add" data-add-to-cart="${productId}">Add to cart</button>
-    ${createRemoveButton("data-remove-from-wishlist", product)}
-  `);
-}
-
 function updateWishlistButtons() {
   const ids = getWishlist();
 
@@ -46,11 +36,6 @@ function updateWishlistButtons() {
 }
 
 function renderWishlist() {
-  const ids = getWishlist();
-
-  document.querySelector("[data-wishlist-count]").textContent = ids.length;
-  document.querySelector("#wishlist-panel").innerHTML = ids.length
-    ? `<ul class="panel-list">${ids.map(createWishlistItem).join("")}</ul>`
-    : '<p class="panel-empty">Your wishlist is empty.</p>';
   updateWishlistButtons();
+  document.dispatchEvent(new Event("wishlist:change"));
 }

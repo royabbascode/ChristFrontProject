@@ -219,7 +219,6 @@
 }
 
 .panel-quantity button,
-.panel-add,
 .panel-remove {
   border: 0;
   background: none;
@@ -228,13 +227,6 @@
 
 .panel-quantity button {
   padding: 0 4px;
-}
-
-.panel-add {
-  padding: 0;
-  color: var(--color-green);
-  font-size: 12px;
-  text-transform: uppercase;
 }
 
 .panel-remove {
