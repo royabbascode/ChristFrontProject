@@ -15,9 +15,18 @@
   <link rel="stylesheet" href="assets/css/variables.css">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages/contact.css">
 
   <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script defer src="assets/js/data/products.js"></script>
+  <script defer src="assets/js/storage.js"></script>
+  <script defer src="assets/js/product-card.js"></script>
+  <script defer src="assets/js/cart.js"></script>
+  <script defer src="assets/js/wishlist.js"></script>
   <script defer src="assets/js/main.js"></script>
+  <script defer src="assets/js/pages/contact.js"></script>
 </head>
 <body>
   <header class="site-header">
@@ -37,17 +46,19 @@
 
         <ul class="header-actions">
           <li><a href="#" data-inactive-link>My Account</a></li>
-          <li>
-            <button type="button" class="icon-button" aria-label="Open wishlist">
+          <li class="dropdown">
+            <button type="button" class="icon-button" data-bs-toggle="dropdown" data-bs-auto-close="outside" data-bs-display="static" aria-expanded="false" aria-label="Open wishlist">
               Wishlist
               <span class="count-badge" data-wishlist-count>0</span>
             </button>
+            <div class="dropdown-menu mini-panel" id="wishlist-panel"></div>
           </li>
-          <li>
-            <button type="button" class="icon-button cart-button" aria-label="Open cart">
+          <li class="dropdown">
+            <button type="button" class="icon-button cart-button" data-bs-toggle="dropdown" data-bs-auto-close="outside" data-bs-display="static" aria-expanded="false" aria-label="Open cart">
               <i class="fa fa-shopping-cart"></i>
               <span class="count-badge" data-cart-count>0</span>
             </button>
+            <div class="dropdown-menu mini-panel" id="cart-panel"></div>
           </li>
         </ul>
       </div>
@@ -90,7 +101,50 @@
   </header>
 
   <main>
-    <h1 class="visually-hidden">Contact Us</h1>
+    <section class="page-banner">
+      <h1>Contact Us</h1>
+    </section>
+
+    <section class="contact-section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-xl-10">
+            <div class="contact-card">
+              <div class="row">
+                <div class="col-12 col-lg-5">
+                  <h2>Contact Info</h2>
+                  <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+                  <address>
+                    <p><span>Address:</span>House 09, Road 3, Dhaka</p>
+                    <p><span>Email:</span>christ@email.com</p>
+                    <p><span>Phone:</span>+99 854 785 65</p>
+                  </address>
+                  <div class="contact-social">
+                    <a href="#" data-inactive-link aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+                    <a href="#" data-inactive-link aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+                    <a href="#" data-inactive-link aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                    <a href="#" data-inactive-link aria-label="Pinterest"><i class="fa fa-pinterest-p"></i></a>
+                  </div>
+                </div>
+                <div class="col-12 col-lg-7">
+                  <div class="contact-form">
+                    <h2>Send Your Message</h2>
+                    <form id="contact-form">
+                      <input type="text" name="name" placeholder="Your Name" aria-label="Your Name" pattern=".*\S.*" required>
+                      <input type="email" name="email" placeholder="Your Email" aria-label="Your Email" required>
+                      <textarea name="message" placeholder="Your Message" aria-label="Your Message" required></textarea>
+                      <button type="submit">Submit</button>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <iframe class="contact-map" title="Store location on the map" src="https://maps.google.com/maps?q=30.249796,-97.754667&amp;z=15&amp;output=embed" loading="lazy"></iframe>
   </main>
 
   <footer class="site-footer">
