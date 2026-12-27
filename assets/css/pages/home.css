@@ -434,17 +434,6 @@
   .hero-slider .slider-dots {
     bottom: 15px;
   }
-
-  .banners {
-    padding-top: 60px;
-  }
-
-  .reviews,
-  .newsletter,
-  .blog {
-    padding-top: 60px;
-    padding-bottom: 60px;
-  }
 }
 
 @media (max-width: 479.98px) {

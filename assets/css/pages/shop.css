@@ -34,9 +34,3 @@
 .page-arrow:hover {
   background-color: var(--color-green);
 }
-
-@media (max-width: 767.98px) {
-  .shop-section {
-    padding: 60px 0;
-  }
-}

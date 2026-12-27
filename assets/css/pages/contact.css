@@ -111,16 +111,8 @@
 }
 
 @media (max-width: 767.98px) {
-  .contact-section {
-    padding-top: 60px;
-  }
-
   .contact-card {
-    padding: 40px 20px 40px 40px;
-  }
-
-  .contact-card::before {
-    left: 16px;
+    padding: 40px;
   }
 
   .contact-map {
@@ -131,5 +123,11 @@
 @media (min-width: 1200px) {
   .contact-card {
     margin: 0 30px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .contact-card::before {
+    display: none;
   }
 }
