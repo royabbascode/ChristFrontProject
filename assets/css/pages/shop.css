@@ -1,0 +1,44 @@
+.shop-section {
+  padding: 100px 0;
+  scroll-margin-top: 20px;
+}
+
+.pagination-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 60px;
+}
+
+.page-button {
+  min-width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--color-text);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.page-button:hover,
+.page-button.active {
+  background-color: var(--color-section);
+  color: var(--color-dark);
+}
+
+.page-arrow,
+.page-arrow:hover {
+  background-color: var(--color-dark);
+  color: var(--color-white);
+}
+
+.page-arrow:hover {
+  background-color: var(--color-primary);
+}
+
+@media (max-width: 767.98px) {
+  .shop-section {
+    padding: 50px 0;
+  }
+}
