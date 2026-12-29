@@ -51,6 +51,27 @@ function renderLists() {
   renderWishlist();
 }
 
+const NOTICE_DURATION = 2000;
+let noticeTimer;
+
+function createNotice() {
+  const notice = document.createElement("div");
+  notice.className = "cart-notice";
+  notice.setAttribute("role", "status");
+  document.body.append(notice);
+  return notice;
+}
+
+const cartNotice = createNotice();
+
+function showCartNotice(productId) {
+  cartNotice.textContent = `${findProduct(productId).name} added to cart`;
+  cartNotice.classList.add("visible");
+
+  clearTimeout(noticeTimer);
+  noticeTimer = setTimeout(() => cartNotice.classList.remove("visible"), NOTICE_DURATION);
+}
+
 function handleListClick(event) {
   const button = event.target.closest("button");
   if (!button) return;
@@ -60,6 +81,7 @@ function handleListClick(event) {
   if (addId) {
     const quantityInput = button.dataset.quantityFrom && document.querySelector(button.dataset.quantityFrom);
     addToCart(Number(addId), quantityInput ? Number(quantityInput.value) : 1);
+    showCartNotice(Number(addId));
   }
   if (toggleId) toggleWishlist(Number(toggleId));
   if (cartId) removeFromCart(Number(cartId));

@@ -283,3 +283,33 @@
     transform: translateX(-50%);
   }
 }
+
+.cart-notice {
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  z-index: 1100;
+  width: max-content;
+  max-width: calc(100% - 32px);
+  padding: 10px 24px;
+  border-radius: var(--radius);
+  background-color: var(--color-green);
+  color: var(--color-white);
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, 10px);
+  transition: all 0.3s ease;
+}
+
+.cart-notice.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+@media (max-width: 767.98px) {
+  .cart-notice {
+    bottom: 68px;
+  }
+}
