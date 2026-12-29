@@ -1,3 +1,16 @@
+function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function initScrollTopLinks() {
+  document.addEventListener("click", (event) => {
+    if (event.target.closest("[data-scroll-top]")) {
+      event.preventDefault();
+      scrollToTop();
+    }
+  });
+}
+
 function disableInactiveLinks() {
   document.addEventListener("click", (event) => {
     if (event.target.closest("[data-inactive-link]")) {
@@ -17,9 +30,7 @@ function toggleStickyElements() {
 
 function initScrollEffects() {
   window.addEventListener("scroll", toggleStickyElements, { passive: true });
-  document.querySelector(".scroll-up").addEventListener("click", () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  });
+  document.querySelector(".scroll-up").addEventListener("click", scrollToTop);
   toggleStickyElements();
 }
 
@@ -57,6 +68,7 @@ function handleListClick(event) {
 }
 
 disableInactiveLinks();
+initScrollTopLinks();
 initScrollEffects();
 initSearchToggle();
 document.addEventListener("click", handleListClick);
