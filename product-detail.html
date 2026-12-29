@@ -113,7 +113,9 @@
             <div class="gallery">
               <div class="thumbnails">
                 <button type="button" class="thumbnail-arrow thumbnail-prev" data-image-step="-1" aria-label="Previous image"><i class="fa fa-angle-up"></i></button>
-                <div class="thumbnail-list" id="thumbnail-list"></div>
+                <div class="thumbnail-window">
+                  <div class="thumbnail-list" id="thumbnail-list"></div>
+                </div>
                 <button type="button" class="thumbnail-arrow thumbnail-next" data-image-step="1" aria-label="Next image"><i class="fa fa-angle-down"></i></button>
               </div>
               <div class="main-image">
@@ -162,11 +164,11 @@
           <button type="button" data-bs-toggle="tab" data-bs-target="#reviews" role="tab" aria-selected="false">Reviews</button>
         </div>
         <div class="tab-content">
-          <div class="tab-pane fade show active" id="more-info" role="tabpanel">
+          <div class="tab-pane active" id="more-info" role="tabpanel">
             <p>Fashion has been creating well-designed collections since 2010. The brand offers feminine designs delivering stylish separates and statement dresses which have since evolved into a full ready-to-wear collection in which every item is a vital part of a woman's wardrobe. The result? Cool, easy, chic looks with youthful elegance and unmistakable signature style. All the beautiful pieces are made in Italy and manufactured with the greatest attention.</p>
           </div>
-          <div class="tab-pane fade" id="data-sheet" role="tabpanel">
-            <table class="table table-bordered">
+          <div class="tab-pane" id="data-sheet" role="tabpanel">
+            <table class="data-table">
               <tbody>
                 <tr><th scope="row">Compositions</th><td>Cotton</td></tr>
                 <tr><th scope="row">Styles</th><td>Casual</td></tr>
@@ -174,7 +176,7 @@
               </tbody>
             </table>
           </div>
-          <div class="tab-pane fade" id="reviews" role="tabpanel">
+          <div class="tab-pane" id="reviews" role="tabpanel">
             <a class="button button-dark" href="#" data-inactive-link>Be the first to write your review!</a>
           </div>
         </div>
