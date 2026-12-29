@@ -81,8 +81,23 @@
                 </ul>
               </li>
               <li><a href="#" data-inactive-link>About</a></li>
-              <li><a href="#" data-inactive-link>Pages</a></li>
-              <li><a href="#" data-inactive-link>Blog</a></li>
+              <li class="has-submenu">
+                <a href="#" data-inactive-link>Pages</a>
+                <button type="button" class="icon-button submenu-toggle d-md-none" data-bs-toggle="collapse" data-bs-target="#pagesMenu" aria-controls="pagesMenu" aria-expanded="false" aria-label="Toggle pages menu"><i class="fa fa-plus"></i></button>
+                <ul class="sub-menu collapse d-md-block" id="pagesMenu">
+                  <li><a href="#" data-inactive-link>Cart</a></li>
+                  <li><a href="#" data-inactive-link>Checkout</a></li>
+                  <li><a href="wishlist.html">Wishlist</a></li>
+                </ul>
+              </li>
+              <li class="has-submenu">
+                <a href="#" data-inactive-link>Blog</a>
+                <button type="button" class="icon-button submenu-toggle d-md-none" data-bs-toggle="collapse" data-bs-target="#blogMenu" aria-controls="blogMenu" aria-expanded="false" aria-label="Toggle blog menu"><i class="fa fa-plus"></i></button>
+                <ul class="sub-menu collapse d-md-block" id="blogMenu">
+                  <li><a href="#" data-inactive-link>Blog page</a></li>
+                  <li><a href="#" data-inactive-link>Blog details</a></li>
+                </ul>
+              </li>
               <li><a href="contact.html">Contact</a></li>
             </ul>
           </div>
