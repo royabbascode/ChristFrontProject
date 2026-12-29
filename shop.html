@@ -72,7 +72,14 @@
           <div class="collapse d-md-block menu-collapse" id="mainMenu">
             <ul class="menu-list">
               <li><a href="index.html">Home</a></li>
-              <li><a href="shop.html" class="active" aria-current="page">Shop</a></li>
+              <li class="has-submenu">
+                <a href="shop.html" class="active" aria-current="page">Shop</a>
+                <button type="button" class="icon-button submenu-toggle d-md-none" data-bs-toggle="collapse" data-bs-target="#shopMenu" aria-controls="shopMenu" aria-expanded="false" aria-label="Toggle shop menu"><i class="fa fa-plus"></i></button>
+                <ul class="sub-menu collapse d-md-block" id="shopMenu">
+                  <li><a class="active" href="shop.html">Shop page</a></li>
+                  <li><a href="product-detail.html?id=1">Product details</a></li>
+                </ul>
+              </li>
               <li><a href="#" data-inactive-link>About</a></li>
               <li><a href="#" data-inactive-link>Pages</a></li>
               <li><a href="#" data-inactive-link>Blog</a></li>
