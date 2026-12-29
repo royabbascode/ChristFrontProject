@@ -392,3 +392,11 @@
     padding-left: 16px;
   }
 }
+
+.site-footer h2 a {
+  color: inherit;
+}
+
+.site-footer h2 a:hover {
+  color: var(--color-green);
+}
