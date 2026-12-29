@@ -1,5 +1,17 @@
+const SCROLL_DURATION = 500;
+
 function scrollToTop() {
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  const startPosition = window.scrollY;
+  const startTime = performance.now();
+
+  function step(currentTime) {
+    const progress = Math.min(Math.max((currentTime - startTime) / SCROLL_DURATION, 0), 1);
+    window.scrollTo({ top: startPosition * (1 - progress), behavior: "instant" });
+
+    if (progress < 1) requestAnimationFrame(step);
+  }
+
+  requestAnimationFrame(step);
 }
 
 function initScrollTopLinks() {
