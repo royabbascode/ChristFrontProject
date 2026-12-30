@@ -464,3 +464,12 @@
     text-align: center;
   }
 }
+
+.hero-slider {
+  cursor: grab;
+  user-select: none;
+}
+
+.hero-slider:active {
+  cursor: grabbing;
+}
