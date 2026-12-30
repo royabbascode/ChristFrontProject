@@ -98,3 +98,10 @@
     padding: 60px 0;
   }
 }
+
+@media (max-width: 767.98px) {
+  .wishlist-table .table-empty {
+    padding: 30px 16px;
+    text-align: left;
+  }
+}

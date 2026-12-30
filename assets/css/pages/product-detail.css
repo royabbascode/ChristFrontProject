@@ -337,3 +337,13 @@
   top: 0;
   left: 0;
 }
+
+@media (max-width: 479.98px) {
+  .purchase {
+    gap: 11px;
+  }
+
+  .add-button {
+    padding: 8px 30px;
+  }
+}

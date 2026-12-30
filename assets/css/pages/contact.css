@@ -183,3 +183,22 @@
     display: none;
   }
 }
+
+@media (max-width: 767.98px) {
+  .contact-section {
+    padding-bottom: 120px;
+    background: var(--color-white);
+  }
+
+  .map-wrapper {
+    margin-top: 0;
+  }
+
+  .contact-map {
+    height: 400px;
+  }
+
+  .map-fullscreen {
+    top: 10px;
+  }
+}
