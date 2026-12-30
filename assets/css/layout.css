@@ -400,3 +400,10 @@
 .site-footer h2 a:hover {
   color: var(--color-green);
 }
+
+@media (max-width: 767.98px) {
+  .header-nav.stick .menu-collapse {
+    max-height: calc(100vh - 90px);
+    overflow-y: auto;
+  }
+}
